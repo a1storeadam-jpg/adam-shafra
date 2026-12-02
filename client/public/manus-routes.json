@@ -1,0 +1,8 @@
+{
+  "routes": [
+    { "path": "/", "title": "A1 Store" },
+    { "path": "/contact", "title": "تواصل معي | آدم القيسي" },
+    { "path": "/login", "title": "تسجيل الدخول | A1 Store" },
+    { "path": "/admin", "title": "لوحة الإدارة | A1 Store" }
+  ]
+}
